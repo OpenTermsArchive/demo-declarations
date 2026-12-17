@@ -5,7 +5,7 @@ description: |
   The **Demo** collection tracks changes to the terms of use of services used by Open Terms Archive.
   
   This provides a reference collection for best practices and enables the Open Terms Archive Core Team to be a user of the software it produces.
-dataset: https://github.com/OpenTermsArchive/demo-versions/releases
+dataset: http://162.19.74.224/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/demo-declarations
 versions: https://github.com/OpenTermsArchive/demo-versions
 snapshots: https://github.com/OpenTermsArchive/demo-snapshots
