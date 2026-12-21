@@ -93,6 +93,7 @@ dataset: https://github.com/${repoOwner}/${collectionName}-versions/releases
 declarations: https://github.com/${repoOwner}/${collectionName}-declarations
 versions: https://github.com/${repoOwner}/${collectionName}-versions
 snapshots: https://github.com/${repoOwner}/${collectionName}-snapshots
+trackingResults: https://github.com/${repoOwner}/${collectionName}-tracking-results
 donations: ''
 logo: ''
 languages: []
