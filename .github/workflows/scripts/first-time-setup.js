@@ -51,9 +51,10 @@ async function setupDeploymentFiles() {
 
   const envContent = `${securityComment}
 OTA_ENGINE_SMTP_PASSWORD=<your_smtp_password>
-OTA_ENGINE_GITHUB_TOKEN=<your_github_token>
 OTA_ISSUE_REPORTER_GITHUB_TOKEN=<your_github_token>
-OTA_ISSUE_REPORTER_SMTP_PASSWORD=<your_smtp_password>`;
+OTA_ISSUE_REPORTER_SMTP_PASSWORD=<your_smtp_password>
+OTA_DATASET_PUBLISHER_GITHUB_TOKEN=<your_github_token>
+OTA_DATASET_PUBLISHER_SMTP_PASSWORD=<your_smtp_password>`;
 
   const privateKeyContent = `${securityComment}
 <your_private_key>`;
